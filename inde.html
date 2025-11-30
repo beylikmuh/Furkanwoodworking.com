@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furkan Woodworking</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        nav {
+            background: #34495e;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+        }
+        
+        nav a:hover {
+            color: #3498db;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=1200') center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 3rem;
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .project-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .project-card-content {
+            padding: 1.5rem;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🪵 Furkan Woodworking</h1>
+        <p>Özel Ahşap İşleri ve Tasarım</p>
+    </header>
+    
+    <nav>
+        <a href="#ana-sayfa">Ana Sayfa</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+    
+    <div class="hero">
+        <div>
+            <h2>El İşçiliği ile Ahşap Sanatı</h2>
+            <p>Her proje bir hikaye anlatır</p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <section id="projeler">
+            <h2>Projelerimiz</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400" alt="Masa">
+                    <div class="project-card-content">
+                        <h3>Özel Tasarım Masa</h3>
+                        <p>Masif ceviz ağacından özel tasarım yemek masası</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400" alt="Dolap">
+                    <div class="project-card-content">
+                        <h3>Modern Dolap</h3>
+                        <p>Minimalist tasarım meşe dolap sistemi</p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1565183928294-7d22ff2c3a00?w=400" alt="Raf">
+                    <div class="project-card-content">
+                        <h3>Duvar Rafı</h3>
+                        <p>Rustik tarzda ahşap duvar raf sistemi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="hakkimda" style="margin: 3rem 0;">
+            <h2>Hakkımda</h2>
+            <p>Ahşap işleme sanatına olan tutkumla, her projede kalite ve estetik mükemmelliği hedefliyorum. 
+            Her bir parça, özenle seçilmiş malzemeler ve ustalıkla işlenmiş detaylarla hayat buluyor.</p>
+        </section>
+        
+        <section id="iletisim">
+            <h2>İletişim</h2>
+            <p>Projeleriniz için benimle iletişime geçin:</p>
+            <p>📧 Email: info@furkanwoodworking.com</p>
+            <p>📱 Telefon: +90 XXX XXX XX XX</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 Furkan Woodworking - Tüm hakları saklıdır</p>
+    </footer>
+</body>
+</html>
